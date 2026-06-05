@@ -1,0 +1,19 @@
+﻿@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+@model MVCApp.Models.Loginpage
+
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<form asp-action="creatuser" asp-controller="Home" method="post">
+    <lable asp-for="username">UserName</lable>
+    <input asp-for="username" type="text" /><br>
+    <lable asp-for="password">passord</lable>
+    <input asp-for="password" type="password" /><br>
+    <lable asp-for="role">role</lable>
+    <input asp-for="role" type="text" /><br>
+    <button type="submit">Adduser</button>
+</form>
+<a asp-action="Logins" asp-controller="Home">Loginpage</a>
+<br>
+<a asp-action="Productcrud" asp-controller="Home">product crud</a><br>
+<a asp-action="productcrudview" asp-controller="Home">product crudview</a>

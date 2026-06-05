@@ -1,0 +1,30 @@
+﻿@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+@model List<MVCApp.Models.Produtclass>
+
+<h1>Welcome on Product list page</h1>
+
+<table style="border:1px solid black;width:100%;text-align:center;">
+    <tr style="border:1px solid black">
+        <th>prouctcode</th>
+        <th>Name</th>
+        <th>unitprice</th>
+        <th>stock</th>
+        <th>Action</th>
+    </tr>
+    @foreach (var product in Model)
+    {
+        <tr style="border:1px solid black">
+            <td>@product.prouctcode</td>
+            <td>@product.Name</td>
+            <td>@product.unitprice</td>
+            <td>@product.stock</td>
+            <td>
+                <form asp-action="deleteproduct" method="post">
+                    <input type="hidden" name="Id" value="@product.Id" />
+                    <button>Delete</button>
+                </form>
+                <a asp-action="Productcrud" asp-controller="Home">update</a>
+            </td>
+        </tr>
+    }
+</table>

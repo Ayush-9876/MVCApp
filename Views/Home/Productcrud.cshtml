@@ -1,0 +1,14 @@
+﻿@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+@model MVCApp.Models.Produtclass
+
+<form asp-action="createproduct" asp-controller="Home" method="post">
+    <lable asp-for="prouctcode">prouctcode</lable>
+    <input asp-for="prouctcode" type="number" /><br>
+    <lable asp-for="Name">Name</lable>
+    <input asp-for="Name" type="text" /><br>
+    <lable asp-for="unitprice">unitprice</lable>
+    <input asp-for="unitprice" type="number" /><br>
+    <lable asp-for="stock">stock</lable>
+    <input asp-for="stock" type="number" /><br>
+    <button type="submit">Submit</button>
+</form>
